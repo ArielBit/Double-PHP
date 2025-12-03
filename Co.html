@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UFT-8">
+        <meta  name="viewport" content="Ceci est un site de choix d'image">
+    </head>
+    <body>
+        <h1 style="text-align: center; border: 10px solid black ;">Veuillez faire un choix d'image</h1>
+
+        <form action="Db_0.php" method="get">
+            <!--Déclaration des images -->
+
+            <div style="display: flex; margin-bottom: 50px; margin-top: 30px; align-items: center; justify-content: center;">
+                <figure>
+                <!--Image 1 -->
+                <legend>Image 1</legend> <br>
+                <img src="./Pictures/facebook-ads.webp" alt="facebook" width="200" height="200">
+                <figcaption>Facebook</figcaption>
+            </figure>
+
+            <figure>
+                <!--Image 2 -->
+                <legend>Image 2</legend> <br>
+                <img src="./Pictures/220120-47456-1.webp" alt="ig" width="200" height="200">
+                <figcaption>Instagram</figcaption>
+            </figure>
+
+            <figure>
+                <!--Image 3 -->
+                <legend>Image 3</legend> <br>
+                <img src="./Pictures/gErpwP0t_400x400.webp" alt="linkedin" width="200" height="200">
+                <figcaption>Linkedin</figcaption>
+            </figure>
+            </div>
+            
+
+            <!--Formulaire du choix d'image -->
+            <label for="nom_util">Nom d'utilisateur:</label>
+            <input type="text" name="nom_util" id="nom_util" placeholder="Nom d'utilisateur" required> <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email" placeholder="Email" required> <br><br>
+
+            <label for="mdp">Mot de passe:</label>
+            <input type="password" name="mdp" id="mdp" placeholder=" Max 6 chiffres" maxlength="6" required> <br><br>
+
+            <label for="img1">Image 1</label>
+            <input type="radio" value="img1" name="decision" required> 
+
+            <label for="img2">Image 2</label>
+            <input type="radio" value="img2" name="decision" required>
+            
+            <label for="img3">Image 3</label>
+            <input type="radio" value="img3" name="decision" required> <br><br>
+
+            <input type="submit" value="Soumettre" name="submit">
+
+        </form>
+    </body>
+</html>
